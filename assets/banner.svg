@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome AI Artifact Security Scanning Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="orb-1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb-1)">
+    <animate attributeName="cx" values="220;270;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;130;90" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb-2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;180;230" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Scan Line -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.35">
+    <animate attributeName="y1" values="20;300;20" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="20;300;20" dur="6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Right-side Animated Security Nodes -->
+  <g transform="translate(880, 65)" opacity="0.85">
+    <rect x="0" y="0" width="250" height="190" rx="12" fill="#0F172A" fill-opacity="0.75" stroke="#334155" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">ARTIFACT SCANNER // LIVE</text>
+    <circle cx="225" cy="24" r="5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+      <rect x="18" y="45" width="214" height="28" rx="6" fill="#1E293B"/>
+      <text x="28" y="63" fill="#38BDF8">SafeTensors</text>
+      <text x="172" y="63" fill="#34D399">VERIFIED</text>
+
+      <rect x="18" y="83" width="214" height="28" rx="6" fill="#1E293B"/>
+      <text x="28" y="101" fill="#818CF8">Pickle / PT</text>
+      <text x="172" y="101" fill="#34D399">SCANNED</text>
+
+      <rect x="18" y="121" width="214" height="28" rx="6" fill="#1E293B"/>
+      <text x="28" y="139" fill="#F472B6">AI-BOM</text>
+      <text x="172" y="139" fill="#34D399">SIGNED</text>
+    </g>
+    <rect x="18" y="162" width="214" height="6" rx="3" fill="#1E293B"/>
+    <rect x="18" y="162" width="140" height="6" rx="3" fill="url(#accent-grad)">
+      <animate attributeName="width" values="60;214;60" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g transform="translate(64, 92)">
+    <rect x="0" y="-32" width="220" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="110" y="-16" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">MLSECOPS &amp; AI SUPPLY CHAIN</text>
+
+    <text x="0" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+      Awesome AI Artifact
+    </text>
+    <text x="0" y="80" fill="url(#accent-grad)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+      Security Scanning
+    </text>
+    <text x="0" y="118" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="400">
+      Curated SaaS Platforms &amp; Open-Source Tools for Model Scanning, AI-BOMs &amp; Verification
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 144)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="130" height="26" rx="13" fill="#0F172A" stroke="#334155"/>
+      <text x="65" y="17" text-anchor="middle" fill="#E2E8F0">Pickle &amp; SafeTensors</text>
+
+      <rect x="142" y="0" width="118" height="26" rx="13" fill="#0F172A" stroke="#334155"/>
+      <text x="201" y="17" text-anchor="middle" fill="#E2E8F0">AI-BOM &amp; Signing</text>
+
+      <rect x="272" y="0" width="136" height="26" rx="13" fill="#0F172A" stroke="#334155"/>
+      <text x="340" y="17" text-anchor="middle" fill="#E2E8F0">MCP &amp; Agent Skills</text>
+    </g>
+  </g>
+</svg>

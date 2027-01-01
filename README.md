@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Artifact Security Scanning Banner" width="100%"/>
+</p>
+
 # Awesome AI Artifact Security Scanning
 
 ## Best AI Model Security Scanning, MLSecOps & AI-BOM Tools (2027)
