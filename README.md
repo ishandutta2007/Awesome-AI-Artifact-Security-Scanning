@@ -1,2 +1,128 @@
 # Awesome-AI-Artifact-Security-Scanning
 
+# Top AI Artifact Security Scanning Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on AI Model Serialization Scanning, Supply-Chain Integrity, AI-BOMs & Artifact Verification*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Artifact Security Scanning**. These tools inspect machine learning model weights, serialized files (Pickle, PyTorch, TensorFlow, Keras, ONNX, GGUF, SafeTensors), datasets, MCP servers, and agent skills for embedded malware, arbitrary code execution payloads, backdoors, and supply-chain vulnerabilities before deployment.
+
+**Examples** include JFrog AI Asset Scanning, Protect AI Guardian, HiddenLayer, Lakera, Snyk AI, Robust Intelligence, Wiz AI-SPM, Cranium, Mindgard, and Virtue AI (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, offline static model scanning, pickle bytecode decompilation, cryptographic model signing, and AI Bill of Materials (AI-BOM) generation — ideal for MLSecOps engineers, AppSec teams, and AI developers securing model registries and CI/CD pipelines.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog AI Asset Scanning](https://jfrog.com/ai-security/)**  
+  Enterprise software and AI supply-chain scanner combining deterministic Xray inspection and semantic scanning to vet ML models, MCP servers, agent skills, and plugins inside Artifactory.
+
+- **[Protect AI Guardian](https://protectai.com)**  
+  Enterprise model scanning and AI supply-chain security product supporting 35+ model formats, behavioral backdoor detection, AI-BOM generation, and registry gating across SageMaker, Databricks, and Hugging Face.
+
+- **[HiddenLayer Model Scanner](https://www.hiddenlayer.com/)**  
+  AI supply-chain security module that statically inspects third-party and proprietary model files across 30+ frameworks for embedded malware, serialization exploits, and backdoors without executing them.
+
+- **[Lakera](https://lakera.ai)**  
+  Real-time AI security platform protecting AI applications and model pipelines against adversarial inputs, prompt injections, and data leakage.
+
+- **[Snyk AI (Snyk Studio & AI-SPM)](https://snyk.io)**  
+  Developer-first security platform providing AI Bill of Materials (AI-BOM), dependency vulnerability scanning, and automated remediation across AI codebases and model workflows.
+
+- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
+  Automated AI validation and security testing platform that scans models and datasets for integrity flaws, backdoors, and adversarial vulnerabilities prior to production release.
+
+- **[Wiz AI-SPM](https://wiz.io)**  
+  Cloud-native AI Security Posture Management discovering model artifacts, training datasets, and shadow AI pipelines across cloud environments while mapping toxic permission paths.
+
+- **[Cranium AI](https://cranium.ai/)**  
+  AI security and governance platform that scans code and repositories to generate CycloneDX/SPDX AI-BOMs, inspects model artifacts, and maps compliance to the EU AI Act and NIST AI RMF.
+
+- **[Mindgard](https://mindgard.ai/)**  
+  Continuous attack-led AI security platform combining artifact/surface reconnaissance with automated red teaming across Hugging Face models, containers, and agentic pipelines.
+
+- **[Virtue AI](https://virtueai.com)**  
+  Enterprise AI safety and security suite delivering automated vulnerability scanning, adversarial stress-testing, and compliance verification for foundation models and AI deployments.
+
+
+## Open-Source GitHub Projects
+
+- **[Promptfoo ModelAudit](https://github.com/promptfoo/modelaudit)**  
+  Offline static security scanner supporting 40+ AI/ML formats—including Pickle, PyTorch, SafeTensors, ONNX, TensorFlow, Keras, and GGUF—with SARIF/JSON output for CI/CD gating.
+
+- **[Protect AI ModelScan](https://github.com/protectai/modelscan)**  
+  Open-source model serialization scanner that statically inspects PyTorch, TensorFlow, Keras, and Pickle files for unsafe operations and arbitrary code execution exploits.
+
+- **[Trail of Bits Fickling](https://github.com/trailofbits/fickling)**  
+  Python pickle bytecode decompiler, static analyzer, and runtime hook utility built to detect malicious payloads and enforce safe allowlists when loading ML models.
+
+- **[Hugging Face Picklescan](https://github.com)**  
+  Lightweight open-source security scanner used on Hugging Face Hub to inspect Python pickle archives and PyTorch checkpoints for dangerous imports and globals.
+
+- **[Hugging Face SafeTensors](https://github.com)**  
+  Zero-copy, memory-mapped tensor storage format designed to eliminate arbitrary code execution risks inherent in pickle-based model serialization.
+
+- **[Sigstore Model Transparency](https://github.com)**  
+  Open-source cryptographic signing and verification toolkit for AI/ML models ensuring artifact provenance, integrity, and tamper detection across registries.
+
+- **[NVIDIA SkillSpector](https://github.com)**  
+  Static security scanner for AI agent skills and MCP artifacts that detects 71 risk patterns including tool poisoning, memory poisoning, and privilege escalation.
+
+- **[Cisco AI Defense / ClamAV ML Signatures](https://github.com)**  
+  Open-source antivirus engine leveraged with custom ML/AI signatures to scan public model repositories and serialized weight files for known malware payloads.
+
+- **[CycloneDX / Syft AI-BOM Generators](https://github.com)**  
+  Open-source CLI and library for generating Software and AI Bills of Materials (SBOM/AI-BOM) from container images, filesystems, and ML dependency manifests.
+
+- **[OWASP AIBOM Generator](https://github.com)**  
+  Community-driven open-source tooling and schema for cataloging model weights, datasets, training provenance, and third-party AI dependencies.
+
+- **[Giskard](https://github.com)**  
+  Open-source testing and vulnerability scanning framework that audits ML and LLM artifacts for backdoors, data leakage, hallucinations, and robustness flaws.
+
+- **[NVIDIA garak](https://github.com)**  
+  Open-source LLM vulnerability scanner and probing framework used to test model artifacts for jailbreaks, data extraction, and safety regressions before deployment.
+
+- **[Tencent AI-Infra-Guard](https://github.com)**  
+  Full-stack open-source AI security scanner covering model artifact red-teaming, MCP server auditing, and AI infrastructure misconfiguration checks.
+
+- **[Repo Forensics](https://github.com)**  
+  Offline static security auditor built to inspect AI repositories, agent skills, plugins, and MCP configurations for hidden supply-chain risks prior to installation.
+
+### Additional Strong Open-Source Options
+
+- **[Trivy (Aqua Security)](https://github.com)** for scanning ML container images, Python dependencies, and AI-BOM manifests in CI/CD pipelines.
+- **[Semgrep ML Rules](https://github.com)** for static code analysis catching unsafe `torch.load()` and `pickle.loads()` deserialization patterns.
+- **[MLSecOps YARA Rules](https://github.com)** for custom binary signature matching across suspicious serialized weights and archives.
+- **[Counterfit (Microsoft)](https://github.com)** for automated adversarial security assessment of ML model endpoints and artifacts.
+- **[Adversarial Robustness Toolbox (ART)](https://github.com)** for evaluating model artifacts against poisoning, evasion, and extraction attacks.
+
+**Frameworks for building custom systems**: Combine **SafeTensors** (format policy) with **Promptfoo ModelAudit** + **Protect AI ModelScan** (multi-scanner static inspection), **Sigstore Model Transparency** (cryptographic signing), and **Syft** (AI-BOM generation) for defense-in-depth AI artifact security.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Static artifact scanners detect known deserialization exploits and unsafe opcodes, but organizations should still prefer safe formats like **SafeTensors**, verify cryptographic signatures, and load untrusted models inside isolated sandboxes.
+- Self-hosted open-source solutions require continuous rule updates and CI/CD policy enforcement.
+
+---
+
+**Made for MLSecOps engineers, AppSec teams, AI architects, and open-source builders.**  
+Let's make AI model supply chains and artifacts more transparent, verifiable, and secure.
