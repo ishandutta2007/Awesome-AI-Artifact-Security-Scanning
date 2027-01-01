@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI security and artifact supply-chain scanning market is estimated at **$4B–$6B+** and is expanding rapidly as enterprises deploy serialized ML models, MCP servers, and agentic workflows into production. The sector is **moderately fragmented with accelerating consolidation**, as major cloud and cybersecurity incumbents (Cisco, Google, Palo Alto Networks, Check Point, and Fortinet) acquire specialized startups while independent vendors compete on format coverage, AI-BOM compliance, and runtime integration.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
