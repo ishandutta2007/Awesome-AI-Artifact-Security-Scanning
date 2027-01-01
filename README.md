@@ -65,105 +65,44 @@ The global AI security and artifact supply-chain scanning market is estimated at
 
 ## Open-Source GitHub Projects
 
+- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+  Comprehensive open-source security scanner for ML container images, Python dependencies, and CycloneDX/SPDX AI-BOM manifests in CI/CD pipelines.
 
-
-- **[Promptfoo ModelAudit](https://github.com/promptfoo/modelaudit)**  
-
-  Offline static security scanner supporting 40+ AI/ML formats—including Pickle, PyTorch, SafeTensors, ONNX, TensorFlow, Keras, and GGUF—with SARIF/JSON output for CI/CD gating.
-
-
-
-- **[Protect AI ModelScan](https://github.com/protectai/modelscan)**  
-
-  Open-source model serialization scanner that statically inspects PyTorch, TensorFlow, Keras, and Pickle files for unsafe operations and arbitrary code execution exploits.
-
-
-
-- **[Trail of Bits Fickling](https://github.com/trailofbits/fickling)**  
-
-  Python pickle bytecode decompiler, static analyzer, and runtime hook utility built to detect malicious payloads and enforce safe allowlists when loading ML models.
-
-
-
-- **[Hugging Face Picklescan](https://github.com)**  
-
-  Lightweight open-source security scanner used on Hugging Face Hub to inspect Python pickle archives and PyTorch checkpoints for dangerous imports and globals.
-
-
-
-- **[Hugging Face SafeTensors](https://github.com)**  
-
-  Zero-copy, memory-mapped tensor storage format designed to eliminate arbitrary code execution risks inherent in pickle-based model serialization.
-
-
-
-- **[Sigstore Model Transparency](https://github.com)**  
-
-  Open-source cryptographic signing and verification toolkit for AI/ML models ensuring artifact provenance, integrity, and tamper detection across registries.
-
-
-
-- **[NVIDIA SkillSpector](https://github.com)**  
-
-  Static security scanner for AI agent skills and MCP artifacts that detects 71 risk patterns including tool poisoning, memory poisoning, and privilege escalation.
-
-
-
-- **[Cisco AI Defense / ClamAV ML Signatures](https://github.com)**  
-
-  Open-source antivirus engine leveraged with custom ML/AI signatures to scan public model repositories and serialized weight files for known malware payloads.
-
-
-
-- **[CycloneDX / Syft AI-BOM Generators](https://github.com)**  
-
-  Open-source CLI and library for generating Software and AI Bills of Materials (SBOM/AI-BOM) from container images, filesystems, and ML dependency manifests.
-
-
-
-- **[OWASP AIBOM Generator](https://github.com)**  
-
-  Community-driven open-source tooling and schema for cataloging model weights, datasets, training provenance, and third-party AI dependencies.
-
-
-
-- **[Giskard](https://github.com)**  
-
-  Open-source testing and vulnerability scanning framework that audits ML and LLM artifacts for backdoors, data leakage, hallucinations, and robustness flaws.
-
-
-
-- **[NVIDIA garak](https://github.com)**  
-
+- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   Open-source LLM vulnerability scanner and probing framework used to test model artifacts for jailbreaks, data extraction, and safety regressions before deployment.
 
+- **[Syft (Anchore)](https://github.com/anchore/syft)** [![GitHub stars](https://img.shields.io/github/stars/anchore/syft?style=social&color=white)](https://github.com/anchore/syft/stargazers)  
+  Open-source CLI and library for generating Software and AI Bills of Materials (SBOM/AI-BOM) from container images, filesystems, and ML dependency manifests.
 
-
-- **[Tencent AI-Infra-Guard](https://github.com)**  
-
+- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
   Full-stack open-source AI security scanner covering model artifact red-teaming, MCP server auditing, and AI infrastructure misconfiguration checks.
 
+- **[Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/adversarial-robustness-toolbox?style=social&color=white)](https://github.com/Trusted-AI/adversarial-robustness-toolbox/stargazers)  
+  Python library for evaluating ML model artifacts against poisoning, evasion, extraction, and inference attacks.
 
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+  Open-source testing and vulnerability scanning framework that audits ML and LLM artifacts for backdoors, data leakage, hallucinations, and robustness flaws.
 
-- **[Repo Forensics](https://github.com)**  
+- **[Hugging Face SafeTensors](https://github.com/huggingface/safetensors)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/safetensors?style=social&color=white)](https://github.com/huggingface/safetensors/stargazers)  
+  Zero-copy, memory-mapped tensor storage format designed to eliminate arbitrary code execution risks inherent in pickle-based model serialization.
 
-  Offline static security auditor built to inspect AI repositories, agent skills, plugins, and MCP configurations for hidden supply-chain risks prior to installation.
+- **[Counterfit (Microsoft)](https://github.com/Azure/counterfit)** [![GitHub stars](https://img.shields.io/github/stars/Azure/counterfit?style=social&color=white)](https://github.com/Azure/counterfit/stargazers)  
+  Command-line tool and automation framework for assessing the adversarial security of ML model endpoints and artifacts.
 
+- **[Protect AI ModelScan](https://github.com/protectai/modelscan)** [![GitHub stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
+  Open-source model serialization scanner that statically inspects PyTorch, TensorFlow, Keras, and Pickle files for unsafe operations and arbitrary code execution exploits.
 
+- **[Trail of Bits Fickling](https://github.com/trailofbits/fickling)** [![GitHub stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers)  
+  Python pickle bytecode decompiler, static analyzer, and runtime hook utility built to detect malicious payloads and enforce safe allowlists when loading ML models.
 
-### Additional Strong Open-Source Options
+- **[Picklescan](https://github.com/mmaitre314/picklescan)** [![GitHub stars](https://img.shields.io/github/stars/mmaitre314/picklescan?style=social&color=white)](https://github.com/mmaitre314/picklescan/stargazers)  
+  Lightweight open-source security scanner used on Hugging Face Hub to inspect Python pickle archives and PyTorch checkpoints for dangerous imports and globals.
 
+- **[Sigstore Model Transparency](https://github.com/sigstore/model-transparency)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/model-transparency?style=social&color=white)](https://github.com/sigstore/model-transparency/stargazers)  
+  Open-source cryptographic signing and verification toolkit for AI/ML models ensuring artifact provenance, integrity, and tamper detection across registries.
 
-
-- **[Trivy (Aqua Security)](https://github.com)** for scanning ML container images, Python dependencies, and AI-BOM manifests in CI/CD pipelines.
-
-- **[Semgrep ML Rules](https://github.com)** for static code analysis catching unsafe `torch.load()` and `pickle.loads()` deserialization patterns.
-
-- **[MLSecOps YARA Rules](https://github.com)** for custom binary signature matching across suspicious serialized weights and archives.
-
-- **[Counterfit (Microsoft)](https://github.com)** for automated adversarial security assessment of ML model endpoints and artifacts.
-
-- **[Adversarial Robustness Toolbox (ART)](https://github.com)** for evaluating model artifacts against poisoning, evasion, and extraction attacks.
+- **[Promptfoo ModelAudit](https://github.com/promptfoo/modelaudit)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/modelaudit?style=social&color=white)](https://github.com/promptfoo/modelaudit/stargazers)  
+  Offline static security scanner supporting 40+ AI/ML formats—including Pickle, PyTorch, SafeTensors, ONNX, TensorFlow, Keras, and GGUF—with SARIF/JSON output for CI/CD gating.
 
 
 
