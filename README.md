@@ -144,7 +144,17 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Artifact-Security-Scanning&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Artifact-Security-Scanning&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Artifact Security Scanning**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your MLSecOps and AppSec peers.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for MLSecOps engineers, AppSec teams, AI architects, and open-source builders.**  
 
