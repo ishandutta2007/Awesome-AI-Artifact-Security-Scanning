@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[JFrog AI Asset Scanning](https://jfrog.com/ai-security/)**  
-
-  Enterprise software and AI supply-chain scanner combining deterministic Xray inspection and semantic scanning to vet ML models, MCP servers, agent skills, and plugins inside Artifactory.
-
-
-
-- **[Protect AI Guardian](https://protectai.com)**  
-
-  Enterprise model scanning and AI supply-chain security product supporting 35+ model formats, behavioral backdoor detection, AI-BOM generation, and registry gating across SageMaker, Databricks, and Hugging Face.
-
-
-
-- **[HiddenLayer Model Scanner](https://www.hiddenlayer.com/)**  
-
-  AI supply-chain security module that statically inspects third-party and proprietary model files across 30+ frameworks for embedded malware, serialization exploits, and backdoors without executing them.
-
-
-
-- **[Lakera](https://lakera.ai)**  
-
-  Real-time AI security platform protecting AI applications and model pipelines against adversarial inputs, prompt injections, and data leakage.
-
-
-
-- **[Snyk AI (Snyk Studio & AI-SPM)](https://snyk.io)**  
-
-  Developer-first security platform providing AI Bill of Materials (AI-BOM), dependency vulnerability scanning, and automated remediation across AI codebases and model workflows.
-
-
-
-- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
-
-  Automated AI validation and security testing platform that scans models and datasets for integrity flaws, backdoors, and adversarial vulnerabilities prior to production release.
-
-
-
-- **[Wiz AI-SPM](https://wiz.io)**  
-
-  Cloud-native AI Security Posture Management discovering model artifacts, training datasets, and shadow AI pipelines across cloud environments while mapping toxic permission paths.
-
-
-
-- **[Cranium AI](https://cranium.ai/)**  
-
-  AI security and governance platform that scans code and repositories to generate CycloneDX/SPDX AI-BOMs, inspects model artifacts, and maps compliance to the EU AI Act and NIST AI RMF.
-
-
-
-- **[Mindgard](https://mindgard.ai/)**  
-
-  Continuous attack-led AI security platform combining artifact/surface reconnaissance with automated red teaming across Hugging Face models, containers, and agentic pipelines.
-
-
-
-- **[Virtue AI](https://virtueai.com)**  
-
-  Enterprise AI safety and security suite delivering automated vulnerability scanning, adversarial stress-testing, and compliance verification for foundation models and AI deployments.
+| Product | Description | Starting Price | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[JFrog AI Asset Scanning](https://jfrog.com/ai-security/)** | Enterprise software and AI supply-chain scanner combining deterministic Xray inspection and semantic scanning to vet ML models, MCP servers, agent skills, and plugins inside Artifactory. | $150/mo (Pro) / $950+/mo (Enterprise X) | Free OSS/CE self-hosted (Xray excluded); 14-day cloud trial |
+| **[Protect AI Guardian](https://protectai.com)** | Enterprise model scanning and AI supply-chain security product supporting 35+ model formats, behavioral backdoor detection, AI-BOM generation, and registry gating across SageMaker, Databricks, and Hugging Face. | ~$1,500/mo est. (Prisma AIRS credits) | Free open-source ModelScan CLI; enterprise via sales-led PoC |
+| **[HiddenLayer Model Scanner](https://www.hiddenlayer.com/)** | AI supply-chain security module that statically inspects third-party and proprietary model files across 30+ frameworks for embedded malware, serialization exploits, and backdoors without executing them. | ~$2,000/mo est. (Enterprise) | Sales-led PoC / introductory evaluation |
+| **[Lakera](https://lakera.ai)** | Real-time AI security platform protecting AI applications and model pipelines against adversarial inputs, prompt injections, and data leakage. | ~$500/mo est. (Enterprise) | Community Plan: 10,000 requests/mo, API & dashboard access |
+| **[Snyk AI (Snyk Studio & AI-SPM)](https://snyk.io)** | Developer-first security platform providing AI Bill of Materials (AI-BOM), dependency vulnerability scanning, and automated remediation across AI codebases and model workflows. | $25/dev/mo (Team, 5-dev min) | Free forever: up to 5 projects, 100 SAST & 200 SCA tests/mo |
+| **[Robust Intelligence (Cisco)](https://robustintelligence.com)** | Automated AI validation and security testing platform that scans models and datasets for integrity flaws, backdoors, and adversarial vulnerabilities prior to production release. | ~$1,800/mo est. (Cisco AI Defense) | Explorer Edition / sales-led PoC |
+| **[Wiz AI-SPM](https://wiz.io)** | Cloud-native AI Security Posture Management discovering model artifacts, training datasets, and shadow AI pipelines across cloud environments while mapping toxic permission paths. | $2,000+/mo est. ($24,000+/yr for ~100 workloads) | Sales-led PoC / demo only (no public free tier) |
+| **[Cranium AI](https://cranium.ai/)** | AI security and governance platform that scans code and repositories to generate CycloneDX/SPDX AI-BOMs, inspects model artifacts, and maps compliance to the EU AI Act and NIST AI RMF. | ~$1,500/mo est. (Enterprise) | Sales-led demo / PoC (no self-serve free tier) |
+| **[Mindgard](https://mindgard.ai/)** | Continuous attack-led AI security platform combining artifact/surface reconnaissance with automated red teaming across Hugging Face models, containers, and agentic pipelines. | $1,000+/mo (Enterprise) | Free open-source CLI for single-model testing |
+| **[Virtue AI](https://virtueai.com)** | Enterprise AI safety and security suite delivering automated vulnerability scanning, adversarial stress-testing, and compliance verification for foundation models and AI deployments. | ~$1,500/mo est. (Fortinet Enterprise) | Sales-led enterprise PoC (no self-serve free tier) |
 
 
 
