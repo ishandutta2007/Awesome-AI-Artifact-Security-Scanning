@@ -1,18 +1,12 @@
-# Awesome-AI-Artifact-Security-Scanning
+# Awesome AI Artifact Security Scanning
 
-## Top AI Artifact Security Scanning Ecosystem
+## Best AI Model Security Scanning, MLSecOps & AI-BOM Tools (2027)
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Model Serialization Scanning, Supply-Chain Integrity, AI-BOMs & Artifact Verification*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects for AI Supply-Chain Integrity**  
+*Focused on AI Model Serialization Scanning, Pickle Deserialization Defense, AI-BOMs & Cryptographic Artifact Verification*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Artifact Security Scanning**. These tools inspect machine learning model weights, serialized files (Pickle, PyTorch, TensorFlow, Keras, ONNX, GGUF, SafeTensors), datasets, MCP servers, and agent skills for embedded malware, arbitrary code execution payloads, backdoors, and supply-chain vulnerabilities before deployment.
+This repository tracks the leading **enterprise SaaS platforms** and **open-source GitHub projects** for **AI Artifact Security Scanning** and **MLSecOps**. These tools inspect machine learning model weights, serialized files (Pickle, PyTorch, TensorFlow, Keras, ONNX, GGUF, SafeTensors), training datasets, MCP servers, and agent skills for embedded malware, arbitrary code execution payloads, backdoors, and AI supply-chain vulnerabilities before production deployment.
 
 
 
