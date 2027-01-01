@@ -4,7 +4,7 @@
 
 # Awesome AI Artifact Security Scanning
 
-## Best AI Model Security Scanning, MLSecOps & AI-BOM Tools (2027)
+## 🛡️ Best AI Model Security Scanning, MLSecOps & AI-BOM Tools (2027)
 
 **Curated List of SaaS Platforms & Open-Source GitHub Projects for AI Supply-Chain Integrity**  
 *Focused on AI Model Serialization Scanning, Pickle Deserialization Defense, AI-BOMs & Cryptographic Artifact Verification*  
@@ -26,23 +26,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI security and artifact supply-chain scanning market is estimated at **$4B–$6B+** and is expanding rapidly as enterprises deploy serialized ML models, MCP servers, and agentic workflows into production. The sector is **moderately fragmented with accelerating consolidation**, as major cloud and cybersecurity incumbents (Cisco, Google, Palo Alto Networks, Check Point, and Fortinet) acquire specialized startups while independent vendors compete on format coverage, AI-BOM compliance, and runtime integration.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +59,7 @@ The global AI security and artifact supply-chain scanning market is estimated at
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive open-source security scanner for ML container images, Python dependencies, and CycloneDX/SPDX AI-BOM manifests in CI/CD pipelines.
@@ -108,7 +106,7 @@ The global AI security and artifact supply-chain scanning market is estimated at
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -126,7 +124,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
